@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-08T15:37:57+00:00",
-  "lastChanged": "2026-12-08T15:37:57+00:00",
+  "lastChecked": "2026-12-09T17:59:15+00:00",
+  "lastChanged": "2026-12-09T17:59:15+00:00",
   "sources": [
     {
       "key": "sdg:{\"dims\":{\"Age\":[\"ALLAGE\"],\"Cause of death\":[\"ALL\",\"TOTAL\"],\"Sex\":[\"BOTHSEX\"]},\"indicator\":\"16.1.2\",\"series\":\"VC_DTH_TOTR\"}",
@@ -36,7 +36,7 @@
         "UKR",
         "YEM"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -59,7 +59,7 @@
         "KEN",
         "USA"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -185,7 +185,7 @@
         "YEM",
         "ZAF"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -337,7 +337,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -516,7 +516,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -728,7 +728,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -940,7 +940,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -957,7 +957,7 @@
       ],
       "countries": [],
       "lastSuccess": null,
-      "consecutiveFailures": 63
+      "consecutiveFailures": 64
     },
     {
       "key": "pip_mean:{}",
@@ -1143,7 +1143,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -1152,15 +1152,160 @@
       "providerUrl": "https://ilostat.ilo.org/",
       "label": "ILOSTAT (LU4)",
       "url": "https://ilostat.ilo.org/",
-      "status": "error",
-      "error": "AdapterError: ILOSTAT download failed for LUU_XLU4_SEX_AGE_RT_A: HTTP 404 from https://www.ilo.org/ilostat-files/WEB_bulk_download/indicator/LUU_XLU4_SEX_AGE_RT_A.csv.gz: <html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.21.5</center>\r\n</body>\r\n</html>\r\n",
+      "status": "ok",
+      "error": null,
       "optional": false,
       "indicators": [
         "labour_underutil"
       ],
-      "countries": [],
-      "lastSuccess": "2026-12-07T15:36:38+00:00",
-      "consecutiveFailures": 1
+      "countries": [
+        "AFG",
+        "AGO",
+        "ALB",
+        "ARE",
+        "ARG",
+        "ARM",
+        "ATG",
+        "AUS",
+        "AUT",
+        "BDI",
+        "BEL",
+        "BFA",
+        "BGD",
+        "BGR",
+        "BHS",
+        "BIH",
+        "BLR",
+        "BLZ",
+        "BOL",
+        "BRA",
+        "BRB",
+        "BRN",
+        "BTN",
+        "CAN",
+        "CHE",
+        "CHL",
+        "CIV",
+        "CMR",
+        "COL",
+        "COM",
+        "CPV",
+        "CRI",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DJI",
+        "DNK",
+        "DOM",
+        "DZA",
+        "ESP",
+        "EST",
+        "ETH",
+        "FIN",
+        "FJI",
+        "FRA",
+        "FSM",
+        "GBR",
+        "GEO",
+        "GHA",
+        "GMB",
+        "GRC",
+        "GRD",
+        "GTM",
+        "GUY",
+        "HND",
+        "HRV",
+        "HTI",
+        "HUN",
+        "IDN",
+        "IRL",
+        "IRN",
+        "IRQ",
+        "ISL",
+        "ITA",
+        "JAM",
+        "JOR",
+        "KAZ",
+        "KEN",
+        "KGZ",
+        "KHM",
+        "KIR",
+        "KOR",
+        "LAO",
+        "LBN",
+        "LBR",
+        "LKA",
+        "LSO",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MDA",
+        "MDG",
+        "MDV",
+        "MHL",
+        "MKD",
+        "MLI",
+        "MLT",
+        "MMR",
+        "MNE",
+        "MNG",
+        "MRT",
+        "MUS",
+        "MWI",
+        "MYS",
+        "NCL",
+        "NGA",
+        "NIC",
+        "NLD",
+        "NOR",
+        "NPL",
+        "NRU",
+        "NZL",
+        "PAK",
+        "PAN",
+        "PHL",
+        "POL",
+        "PRT",
+        "PRY",
+        "PSE",
+        "ROU",
+        "RWA",
+        "SDN",
+        "SEN",
+        "SGP",
+        "SLB",
+        "SLE",
+        "SLV",
+        "SOM",
+        "SRB",
+        "SUR",
+        "SVK",
+        "SVN",
+        "SWE",
+        "SWZ",
+        "SYC",
+        "TGO",
+        "THA",
+        "TJK",
+        "TLS",
+        "TON",
+        "TUN",
+        "TUR",
+        "TUV",
+        "UGA",
+        "UKR",
+        "URY",
+        "USA",
+        "VNM",
+        "VUT",
+        "WSM",
+        "YEM",
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
+      "consecutiveFailures": 0
     },
     {
       "key": "sdg:{\"dims\":{\"Age\":[\"15+\",\"ALLAGE\",\"15-64\"],\"Location\":[\"ALLAREA\"],\"Sex\":[\"FEMALE\"]},\"indicator\":\"5.4.1\",\"series\":\"SL_DOM_TSPD\"}",
@@ -1273,7 +1418,7 @@
         "USA",
         "ZAF"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -1475,7 +1620,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -1677,7 +1822,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -1851,7 +1996,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2000,7 +2145,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2135,7 +2280,7 @@
         "ZAF",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2348,7 +2493,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2554,7 +2699,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2662,7 +2807,7 @@
         "ZAF",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2842,7 +2987,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2859,7 +3004,7 @@
       ],
       "countries": [],
       "lastSuccess": null,
-      "consecutiveFailures": 63
+      "consecutiveFailures": 64
     },
     {
       "key": "whr:{\"column\":[\"Social support\"],\"multiply\":100}",
@@ -2875,7 +3020,7 @@
       ],
       "countries": [],
       "lastSuccess": null,
-      "consecutiveFailures": 63
+      "consecutiveFailures": 64
     },
     {
       "key": "sdg:{\"dims\":{\"Age\":[\"ALLAGE\"],\"Disability status\":[\"_T\",\"TOTAL\"],\"Location\":[\"ALLAREA\"],\"Sex\":[\"BOTHSEX\"]},\"indicator\":\"16.6.2\",\"series\":\"SP_PSR_OSATIS_GOV\"}",
@@ -2937,7 +3082,7 @@
         "VNM",
         "ZAF"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -3167,7 +3312,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -3384,7 +3529,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -3552,7 +3697,7 @@
         "ZAF",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -3726,7 +3871,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -3952,7 +4097,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4140,7 +4285,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4327,7 +4472,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4476,7 +4621,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4518,7 +4663,7 @@
         "UGA",
         "ZMB"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4623,7 +4768,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4790,7 +4935,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4990,7 +5135,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5186,7 +5331,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5388,7 +5533,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5519,7 +5664,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5647,7 +5792,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5711,7 +5856,7 @@
         "USA",
         "ZAF"
       ],
-      "lastSuccess": "2026-12-08T15:37:57+00:00",
+      "lastSuccess": "2026-12-09T17:59:15+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5728,7 +5873,7 @@
       ],
       "countries": [],
       "lastSuccess": null,
-      "consecutiveFailures": 63
+      "consecutiveFailures": 64
     }
   ]
 }
