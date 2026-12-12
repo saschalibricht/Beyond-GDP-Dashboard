@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-11T20:59:54+00:00",
-  "lastChanged": "2026-12-09T17:59:15+00:00",
+  "lastChecked": "2026-12-12T19:46:09+00:00",
+  "lastChanged": "2026-12-12T19:46:09+00:00",
   "sources": [
     {
       "key": "sdg:{\"dims\":{\"Age\":[\"ALLAGE\"],\"Cause of death\":[\"ALL\",\"TOTAL\"],\"Sex\":[\"BOTHSEX\"]},\"indicator\":\"16.1.2\",\"series\":\"VC_DTH_TOTR\"}",
@@ -36,7 +36,7 @@
         "UKR",
         "YEM"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -45,22 +45,15 @@
       "providerUrl": "https://ucdp.uu.se/",
       "label": "UCDP organised violence (API)",
       "url": "https://ucdp.uu.se/",
-      "status": "ok",
-      "error": null,
+      "status": "error",
+      "error": "AdapterError: UCDP battledeaths: no version available (ConnectTimeout for https://ucdpapi.pcr.uu.se/api/battledeaths/24.1: HTTPSConnectionPool(host='ucdpapi.pcr.uu.se', port=443): Max retries exceeded with url: /api/battledeaths/24.1?pagesize=1000&page=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ucdpapi.pcr.uu.se', port=443) at 0x76e471c29e80>, 'Connection to ucdpapi.pcr.uu.se timed out. (connect timeout=27.97464381200001)')))",
       "optional": true,
       "indicators": [
         "conflict_deaths"
       ],
-      "countries": [
-        "BRA",
-        "DEU",
-        "IDN",
-        "IND",
-        "KEN",
-        "USA"
-      ],
+      "countries": [],
       "lastSuccess": "2026-12-11T20:59:54+00:00",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "key": "worldbank:{\"indicator\":\"VC.BTL.DETH\",\"transform\":\"per100k\"}",
@@ -185,7 +178,7 @@
         "YEM",
         "ZAF"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -337,7 +330,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -516,7 +509,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -728,7 +721,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -940,7 +933,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -957,7 +950,7 @@
       ],
       "countries": [],
       "lastSuccess": null,
-      "consecutiveFailures": 66
+      "consecutiveFailures": 67
     },
     {
       "key": "pip_mean:{}",
@@ -1143,7 +1136,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -1304,7 +1297,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -1418,7 +1411,7 @@
         "USA",
         "ZAF"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -1620,7 +1613,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -1822,7 +1815,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -1996,7 +1989,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2145,7 +2138,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2280,7 +2273,7 @@
         "ZAF",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2493,7 +2486,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2699,7 +2692,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2807,7 +2800,7 @@
         "ZAF",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -2987,7 +2980,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -3004,7 +2997,7 @@
       ],
       "countries": [],
       "lastSuccess": null,
-      "consecutiveFailures": 66
+      "consecutiveFailures": 67
     },
     {
       "key": "whr:{\"column\":[\"Social support\"],\"multiply\":100}",
@@ -3020,7 +3013,7 @@
       ],
       "countries": [],
       "lastSuccess": null,
-      "consecutiveFailures": 66
+      "consecutiveFailures": 67
     },
     {
       "key": "sdg:{\"dims\":{\"Age\":[\"ALLAGE\"],\"Disability status\":[\"_T\",\"TOTAL\"],\"Location\":[\"ALLAREA\"],\"Sex\":[\"BOTHSEX\"]},\"indicator\":\"16.6.2\",\"series\":\"SP_PSR_OSATIS_GOV\"}",
@@ -3082,7 +3075,7 @@
         "VNM",
         "ZAF"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -3312,7 +3305,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -3529,7 +3522,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -3697,7 +3690,7 @@
         "ZAF",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -3871,7 +3864,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4097,7 +4090,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4285,7 +4278,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4472,7 +4465,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4621,7 +4614,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4663,7 +4656,7 @@
         "UGA",
         "ZMB"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4768,7 +4761,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -4935,7 +4928,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5135,7 +5128,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5331,7 +5324,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5533,7 +5526,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5664,7 +5657,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5792,7 +5785,7 @@
         "ZMB",
         "ZWE"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5856,7 +5849,7 @@
         "USA",
         "ZAF"
       ],
-      "lastSuccess": "2026-12-11T20:59:54+00:00",
+      "lastSuccess": "2026-12-12T19:46:09+00:00",
       "consecutiveFailures": 0
     },
     {
@@ -5873,7 +5866,7 @@
       ],
       "countries": [],
       "lastSuccess": null,
-      "consecutiveFailures": 66
+      "consecutiveFailures": 67
     }
   ]
 }
