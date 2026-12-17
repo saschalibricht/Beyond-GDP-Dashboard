@@ -13,7 +13,7 @@
     ],
     "countries": [],
     "lastSuccess": null,
-    "consecutiveFailures": 71
+    "consecutiveFailures": 72
   },
   {
     "key": "whr:{\"column\":[\"Life Ladder\",\"Ladder score\"]}",
@@ -29,7 +29,7 @@
     ],
     "countries": [],
     "lastSuccess": null,
-    "consecutiveFailures": 71
+    "consecutiveFailures": 72
   },
   {
     "key": "whr:{\"column\":[\"Social support\"],\"multiply\":100}",
@@ -45,7 +45,7 @@
     ],
     "countries": [],
     "lastSuccess": null,
-    "consecutiveFailures": 71
+    "consecutiveFailures": 72
   },
   {
     "key": "worldbank:{\"indicator\":\"NW.NCA.PC\",\"source\":59}",
@@ -54,13 +54,13 @@
     "label": "World Bank Changing Wealth of Nations",
     "url": "https://www.worldbank.org/en/publication/changing-wealth-of-nations",
     "status": "error",
-    "error": "AdapterError: World Bank API error for NW.NCA.PC: [{'id': '120', 'key': 'Invalid value', 'value': 'The provided parameter value is not valid'}]",
+    "error": "FetchError: ReadTimeout for https://api.worldbank.org/v2/country/all/indicator/NW.NCA.PC: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=60)",
     "optional": false,
     "indicators": [
       "natural_capital"
     ],
     "countries": [],
     "lastSuccess": null,
-    "consecutiveFailures": 71
+    "consecutiveFailures": 72
   }
 ]
